@@ -299,6 +299,30 @@
      "sha256": "4d6ac6b5b240ded695cd08765b85014f62ad8b56b60241fa63f2f10efce0e306"
     }
    ]
+  },
+  {
+   "id": "pryanikov",
+   "name": "Пряников",
+   "model": "ru_RU-pryanikov-medium.onnx",
+   "espeak": "ru",
+   "source": "https://github.com/FreeYaS/goy-voices/blob/feat/pryanikov-voice/src/pryanikov.json",
+   "files": [
+    {
+     "path": "pryanikov/ru_RU-pryanikov-medium.decoder.onnx",
+     "size": 6670558,
+     "sha256": "1909a435c5e36b43f6653f4e44c9157574a5ee34f2c5024d074eee8ba6a68744"
+    },
+    {
+     "path": "pryanikov/ru_RU-pryanikov-medium.encoder.onnx",
+     "size": 15745306,
+     "sha256": "e6f36f9a725b697dfd3fe270bf14cdded8524a42769e7365ec6a0546051907b9"
+    },
+    {
+     "path": "pryanikov/ru_RU-pryanikov-medium.onnx.json",
+     "size": 5626,
+     "sha256": "5dcdc6a54167cc545773374a656d0938db8b1848496adb5f7203f9576a33bb22"
+    }
+   ]
   }
  ]
 }

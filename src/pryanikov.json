@@ -1,0 +1,75 @@
+{
+  "id": "pryanikov",
+  "name": "Пряников",
+  "license": "Apache-2.0",
+  "language": "ru_RU",
+  "sample_rate": 22050,
+  "speakers": 1,
+  "quality": "medium",
+  "espeak": "ru",
+  "training": {
+    "completed": "2026-12-05",
+    "type": "Piper fine-tune",
+    "synthetic_clips": 164,
+    "dataset_duration_seconds": 969.483,
+    "epochs_completed": 1469,
+    "global_step": 26426,
+    "elapsed_seconds": 3504.6
+  },
+  "base_checkpoint": {
+    "voice": "irina (medium)",
+    "repository": "https://huggingface.co/datasets/rhasspy/piper-checkpoints",
+    "path": "ru/ru_RU/irina/medium/epoch=4139-step=929464.ckpt",
+    "sha256": "8a8e1d945bee6c2a7050dd99c3bca24cae4b02adb0d120a135d220079e78601d",
+    "license": "MIT",
+    "license_source": "https://huggingface.co/datasets/rhasspy/piper-checkpoints/blob/main/README.md"
+  },
+  "original_model": {
+    "sha256": "ef6e5c94aeea41649fc38564ade18a4074c3bdeb5ccc12f143b0aa9484ae048f",
+    "size": 63516050,
+    "config_sha256": "5dcdc6a54167cc545773374a656d0938db8b1848496adb5f7203f9576a33bb22"
+  },
+  "preparation": {
+    "goy_core_commit": "abd54aac19f357f6d62224479a9b0fffc706a40c",
+    "splitter_url": "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/71d01e8d40ca78e66723047d4464b445fa47e1ff/src/piper_tts/split_voice_for_streaming.py",
+    "splitter_sha256": "6aca237c5232d2f4ad9cbc8563a1487d5007457d7dbcc99b419f7949ffa2e9f6",
+    "quantizer_url": "https://raw.githubusercontent.com/FreeYaS/goy-core/abd54aac19f357f6d62224479a9b0fffc706a40c/tools/quantize-voice.py",
+    "quantizer_sha256": "c82e316102bc342ed74cbf8e05cbf2ea93485df252d83ce1512bee3da78a0a77",
+    "python": "3.11",
+    "onnx": "1.17.0",
+    "onnxruntime": "1.22.0",
+    "piper_tts": "1.9.0",
+    "encoder_quantization": {
+      "operators": [
+        "Conv"
+      ],
+      "weight_type": "QUInt8",
+      "per_channel": false
+    },
+    "decoder": "fp32",
+    "config": "unchanged"
+  },
+  "files": [
+    {
+      "path": "pryanikov/ru_RU-pryanikov-medium.decoder.onnx",
+      "size": 6670558,
+      "sha256": "1909a435c5e36b43f6653f4e44c9157574a5ee34f2c5024d074eee8ba6a68744"
+    },
+    {
+      "path": "pryanikov/ru_RU-pryanikov-medium.encoder.onnx",
+      "size": 15745306,
+      "sha256": "e6f36f9a725b697dfd3fe270bf14cdded8524a42769e7365ec6a0546051907b9"
+    },
+    {
+      "path": "pryanikov/ru_RU-pryanikov-medium.onnx.json",
+      "size": 5626,
+      "sha256": "5dcdc6a54167cc545773374a656d0938db8b1848496adb5f7203f9576a33bb22"
+    }
+  ],
+  "validation": {
+    "fp32_split_max_abs_error": 0.0,
+    "test_phrases": 3,
+    "streaming_decoder_chunks_valid": true,
+    "int8_finite_non_silent": true
+  }
+}
