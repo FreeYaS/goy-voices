@@ -20,7 +20,7 @@ import urllib.request
 ROOT = Path(__file__).resolve().parents[1]
 META = json.loads((ROOT / 'src/pryanikov.json').read_text())
 NAME = 'ru_RU-pryanikov-medium'
-PROVENANCE_URL = 'https://github.com/FreeYaS/goy-voices/blob/feat/pryanikov-voice/src/pryanikov.json'
+PROVENANCE_URL = 'https://github.com/FreeYaS/goy-voices/blob/9bb454a9cbaa6dfda37ab6ae403d6a16af2b3dfd/src/pryanikov.json'
 
 
 def digest(path):

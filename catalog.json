@@ -305,7 +305,7 @@
    "name": "Пряников",
    "model": "ru_RU-pryanikov-medium.onnx",
    "espeak": "ru",
-   "source": "https://github.com/FreeYaS/goy-voices/blob/feat/pryanikov-voice/src/pryanikov.json",
+   "source": "https://github.com/FreeYaS/goy-voices/blob/9bb454a9cbaa6dfda37ab6ae403d6a16af2b3dfd/src/pryanikov.json",
    "files": [
     {
      "path": "pryanikov/ru_RU-pryanikov-medium.decoder.onnx",
