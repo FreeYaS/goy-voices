@@ -273,6 +273,9 @@
    "name": "Luka",
    "model": "ru_RU-luka-medium.onnx",
    "espeak": "ru",
+   "espeak_dicts": [
+    "ru_dict"
+   ],
    "source": "https://huggingface.co/superkeka/piper-tts-luka/blob/a1a78dd5e1f32fb859e338509cc76012ff42c624/ru/ru_RU/luka/medium/ru_RU-luka-medium.onnx",
    "files": [
     {
@@ -289,6 +292,11 @@
      "path": "luka/ru_RU-luka-medium.onnx.json",
      "size": 4855,
      "sha256": "595d8181574bf4ec7a84e69f52253ee606a589c705b38b238b3f7708b63986fd"
+    },
+    {
+     "path": "luka/ru_dict",
+     "size": 8643480,
+     "sha256": "4d6ac6b5b240ded695cd08765b85014f62ad8b56b60241fa63f2f10efce0e306"
     }
    ]
   }

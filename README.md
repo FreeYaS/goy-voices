@@ -30,10 +30,14 @@ Each voice is the original `medium` model, unchanged in content, prepared by
 | `mari` | Mari — epoch5699 | [ru_RU-mari-medium_epoch5699.onnx](https://huggingface.co/rraaww/ru_piper/blob/ba4a8c784ff536f71e4dd48bd6815092fb02cd65/ru_RU-mari-medium_epoch5699.onnx) | ru-mitrokun |
 | `sova200` | Sova200 | [ru_RU-sova200-medium.onnx](https://huggingface.co/rraaww/ru_piper/blob/ba4a8c784ff536f71e4dd48bd6815092fb02cd65/ru_RU-sova200-medium.onnx) | ru-mitrokun |
 | `sushkov_v4` | Sushkov V4 | [ru_RU-sushkov_v4-medium.onnx](https://huggingface.co/rraaww/ru_piper/blob/ba4a8c784ff536f71e4dd48bd6815092fb02cd65/ru_RU-sushkov_v4-medium.onnx) | ru-mitrokun |
-| `luka` | Luka | [ru_RU-luka-medium.onnx](https://huggingface.co/superkeka/piper-tts-luka/blob/a1a78dd5e1f32fb859e338509cc76012ff42c624/ru/ru_RU/luka/medium/ru_RU-luka-medium.onnx) | ru |
+| `luka` | Luka | [ru_RU-luka-medium.onnx](https://huggingface.co/superkeka/piper-tts-luka/blob/a1a78dd5e1f32fb859e338509cc76012ff42c624/ru/ru_RU/luka/medium/ru_RU-luka-medium.onnx) | ru + own `ru_dict` |
 
 eSpeak data: `ru-mitrokun` is [mitrokun/espeak-ng-data](https://github.com/mitrokun/espeak-ng-data)
 the rraaww voices were trained with; `ru` is the stock espeak-ng `ru`.
+`luka/ru_dict` replaces the stock Russian dictionary for Luka: stock phonemes
+(the ones Luka was trained with) and the stress of mitrokun's data for 3733
+words the stock espeak-ng only guesses (e.g. «го́лоса», «утра́», «до́ктора»).
+Built by `tools/espeak-stress.py` of goy-core; the word list is `src/luka-ru_extra.txt`.
 
 ## License
 
