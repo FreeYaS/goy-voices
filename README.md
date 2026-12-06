@@ -40,6 +40,12 @@ the rraaww voices were trained with; `ru` is the stock espeak-ng `ru`.
 words the stock espeak-ng only guesses (e.g. «го́лоса», «утра́», «до́ктора»).
 Built by `tools/espeak-stress.py` of goy-core; the word list is `src/luka-ru_extra.txt`.
 
+## Training and adding voices
+
+See [the training and preparation guide](docs/VOICE_WORKFLOW.md) for the
+recorded training recipe, GPU budget, export, streaming/INT8 preparation,
+validation, and catalog publication. Agents should read [AGENTS.md](AGENTS.md).
+
 ## Pryanikov
 
 `pryanikov` is the FreeYaS Piper fine-tune trained on 164 synthetic clips
