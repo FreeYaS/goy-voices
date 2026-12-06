@@ -1,0 +1,296 @@
+{
+ "espeak": {
+  "ru-mitrokun": "piper/espeak-ng-data-ru",
+  "ru": "piper/espeak-ng-data"
+ },
+ "voices": [
+  {
+   "id": "terra5871",
+   "name": "Terra5871",
+   "model": "ru_RU-terra5871-medium.onnx",
+   "espeak": "ru-mitrokun",
+   "source": "https://huggingface.co/rraaww/ru_piper/blob/ba4a8c784ff536f71e4dd48bd6815092fb02cd65/ru_RU-terra5871-medium.onnx",
+   "files": [
+    {
+     "path": "terra5871/ru_RU-terra5871-medium.decoder.onnx",
+     "size": 6670623,
+     "sha256": "a68a2e6c1275ae915afd8f2cdfd1f6ad879db14fae04346141c1e150cb89a187"
+    },
+    {
+     "path": "terra5871/ru_RU-terra5871-medium.encoder.onnx",
+     "size": 15745418,
+     "sha256": "0f5391e23ae396618af0a610f4527e6964f64bcf7f2c8eacf0d59633b3212b5b"
+    },
+    {
+     "path": "terra5871/ru_RU-terra5871-medium.onnx.json",
+     "size": 4896,
+     "sha256": "67f1ea8d21a2ddcb7cf60a4f60f8e35a613cc33f0378dff093a7aa8c2b85c13e"
+    }
+   ]
+  },
+  {
+   "id": "terra5862",
+   "name": "Terra5862",
+   "model": "ru_RU-terra5862-medium.onnx",
+   "espeak": "ru-mitrokun",
+   "source": "https://huggingface.co/rraaww/ru_piper/blob/ba4a8c784ff536f71e4dd48bd6815092fb02cd65/ru_RU-terra5862-medium.onnx",
+   "files": [
+    {
+     "path": "terra5862/ru_RU-terra5862-medium.decoder.onnx",
+     "size": 6670869,
+     "sha256": "d1f80badefa9fdc5f38476e4d94b7ec70dc51601026f44e4a1a0b57559b71f8a"
+    },
+    {
+     "path": "terra5862/ru_RU-terra5862-medium.encoder.onnx",
+     "size": 15745414,
+     "sha256": "89e26087ea9952b6be8f653643adb23a9d7e1e14e0e4b6098e3749440fa2847d"
+    },
+    {
+     "path": "terra5862/ru_RU-terra5862-medium.onnx.json",
+     "size": 4896,
+     "sha256": "67f1ea8d21a2ddcb7cf60a4f60f8e35a613cc33f0378dff093a7aa8c2b85c13e"
+    }
+   ]
+  },
+  {
+   "id": "terra5839",
+   "name": "Terra — epoch5839",
+   "model": "ru_RU-terra-medium_epoch5839.onnx",
+   "espeak": "ru-mitrokun",
+   "source": "https://huggingface.co/rraaww/ru_piper/blob/ba4a8c784ff536f71e4dd48bd6815092fb02cd65/ru_RU-terra-medium_epoch5839.onnx",
+   "files": [
+    {
+     "path": "terra5839/ru_RU-terra-medium_epoch5839.decoder.onnx",
+     "size": 6670869,
+     "sha256": "5afa00ef257c0811558575c5b1b9764869ca3a5101533ca4c77182f5cc7f4312"
+    },
+    {
+     "path": "terra5839/ru_RU-terra-medium_epoch5839.encoder.onnx",
+     "size": 15745419,
+     "sha256": "7649348fd2887359caa0c16ce61c8ea73ffd8e00fb4667f6480c69e26b29347e"
+    },
+    {
+     "path": "terra5839/ru_RU-terra-medium_epoch5839.onnx.json",
+     "size": 4896,
+     "sha256": "67f1ea8d21a2ddcb7cf60a4f60f8e35a613cc33f0378dff093a7aa8c2b85c13e"
+    }
+   ]
+  },
+  {
+   "id": "terra5319",
+   "name": "Terra — epoch5319",
+   "model": "ru_RU-terra-medium_epoch5319.onnx",
+   "espeak": "ru-mitrokun",
+   "source": "https://huggingface.co/rraaww/ru_piper/blob/ba4a8c784ff536f71e4dd48bd6815092fb02cd65/ru_RU-terra-medium_epoch5319.onnx",
+   "files": [
+    {
+     "path": "terra5319/ru_RU-terra-medium_epoch5319.decoder.onnx",
+     "size": 6670869,
+     "sha256": "5aa9fff55fec54af11287c5d66384474110ce9a06f8b98a01a6a0b6e116ff65a"
+    },
+    {
+     "path": "terra5319/ru_RU-terra-medium_epoch5319.encoder.onnx",
+     "size": 15745417,
+     "sha256": "0c16d82b4eb0e32ac863e657e95ccbbd07a216eca7c148323015271ea89a1089"
+    },
+    {
+     "path": "terra5319/ru_RU-terra-medium_epoch5319.onnx.json",
+     "size": 4896,
+     "sha256": "67f1ea8d21a2ddcb7cf60a4f60f8e35a613cc33f0378dff093a7aa8c2b85c13e"
+    }
+   ]
+  },
+  {
+   "id": "april420",
+   "name": "April420",
+   "model": "ru_RU-april420-medium.onnx",
+   "espeak": "ru-mitrokun",
+   "source": "https://huggingface.co/rraaww/ru_piper/blob/ba4a8c784ff536f71e4dd48bd6815092fb02cd65/ru_RU-april420-medium.onnx",
+   "files": [
+    {
+     "path": "april420/ru_RU-april420-medium.decoder.onnx",
+     "size": 6670869,
+     "sha256": "0096f606f595c1db7b4b0df908dc6aeddc64c77d94b07ee844cc8a242da815de"
+    },
+    {
+     "path": "april420/ru_RU-april420-medium.encoder.onnx",
+     "size": 15745414,
+     "sha256": "51d62dfa4a2126ebfed6a8a931a9091cb8ab5a4cc8dd39ddfe54469247d43509"
+    },
+    {
+     "path": "april420/ru_RU-april420-medium.onnx.json",
+     "size": 5074,
+     "sha256": "dd8369fc866268211807d119215033a4189113bc7384df34075e03c8bed1bb01"
+    }
+   ]
+  },
+  {
+   "id": "april682",
+   "name": "April682",
+   "model": "ru_RU-april682-medium.onnx",
+   "espeak": "ru-mitrokun",
+   "source": "https://huggingface.co/rraaww/ru_piper/blob/ba4a8c784ff536f71e4dd48bd6815092fb02cd65/ru_RU-april682-medium.onnx",
+   "files": [
+    {
+     "path": "april682/ru_RU-april682-medium.decoder.onnx",
+     "size": 6670869,
+     "sha256": "fa88b050e80c63ab8b7fa7dc95909edbeb063ad4d78b678f3dd2e8504603a9ae"
+    },
+    {
+     "path": "april682/ru_RU-april682-medium.encoder.onnx",
+     "size": 15745420,
+     "sha256": "4472ce42a5a0a20853948030588690a124524ecbd2de8ba6b8c1d974c3ceae04"
+    },
+    {
+     "path": "april682/ru_RU-april682-medium.onnx.json",
+     "size": 5074,
+     "sha256": "dd8369fc866268211807d119215033a4189113bc7384df34075e03c8bed1bb01"
+    }
+   ]
+  },
+  {
+   "id": "dict",
+   "name": "Dict",
+   "model": "ru_RU-dict-medium_epoch3874.onnx",
+   "espeak": "ru-mitrokun",
+   "source": "https://huggingface.co/rraaww/ru_piper/blob/ba4a8c784ff536f71e4dd48bd6815092fb02cd65/ru_RU-dict-medium_epoch3874.onnx",
+   "files": [
+    {
+     "path": "dict/ru_RU-dict-medium_epoch3874.decoder.onnx",
+     "size": 6670869,
+     "sha256": "678481a5d63078d764f6d6058f293e38a8e1cd01baaffeef857d5f6f1ec06149"
+    },
+    {
+     "path": "dict/ru_RU-dict-medium_epoch3874.encoder.onnx",
+     "size": 15745408,
+     "sha256": "d9ccf5cfd0a0667fcde7267f12e059316a98fbabfffeda56194a25582cdfe58f"
+    },
+    {
+     "path": "dict/ru_RU-dict-medium_epoch3874.onnx.json",
+     "size": 4897,
+     "sha256": "ec4c3e610d6083c0654ec13ef00e23062dd81a425e267153d56efc00dc981106"
+    }
+   ]
+  },
+  {
+   "id": "igm3500",
+   "name": "Igm3500",
+   "model": "ru_RU-igm3500-medium.onnx",
+   "espeak": "ru-mitrokun",
+   "source": "https://huggingface.co/rraaww/ru_piper/blob/ba4a8c784ff536f71e4dd48bd6815092fb02cd65/ru_RU-igm3500-medium.onnx",
+   "files": [
+    {
+     "path": "igm3500/ru_RU-igm3500-medium.decoder.onnx",
+     "size": 6670869,
+     "sha256": "4b4f7663962a8763a69ceecc0003cc32a7a746e311569c931bf3df0d3a63d1e5"
+    },
+    {
+     "path": "igm3500/ru_RU-igm3500-medium.encoder.onnx",
+     "size": 15745409,
+     "sha256": "9a919818eedbb2ed6a2be4f3fa0540943b7b66de0fe417fd40a481d8a62fc213"
+    },
+    {
+     "path": "igm3500/ru_RU-igm3500-medium.onnx.json",
+     "size": 4896,
+     "sha256": "67f1ea8d21a2ddcb7cf60a4f60f8e35a613cc33f0378dff093a7aa8c2b85c13e"
+    }
+   ]
+  },
+  {
+   "id": "mari",
+   "name": "Mari — epoch5699",
+   "model": "ru_RU-mari-medium_epoch5699.onnx",
+   "espeak": "ru-mitrokun",
+   "source": "https://huggingface.co/rraaww/ru_piper/blob/ba4a8c784ff536f71e4dd48bd6815092fb02cd65/ru_RU-mari-medium_epoch5699.onnx",
+   "files": [
+    {
+     "path": "mari/ru_RU-mari-medium_epoch5699.decoder.onnx",
+     "size": 6670869,
+     "sha256": "439b9ca566b1003364a120d445fae0f6867007d0d7fee2305dee05fb3ea07eed"
+    },
+    {
+     "path": "mari/ru_RU-mari-medium_epoch5699.encoder.onnx",
+     "size": 15745419,
+     "sha256": "1de661cc67930b4c2f1976f13000f9c91cd26223d36f5345e1e8b39127fd65d2"
+    },
+    {
+     "path": "mari/ru_RU-mari-medium_epoch5699.onnx.json",
+     "size": 4897,
+     "sha256": "ebb1740b93370d90a74587a38b4827958522497ad026849339f9d1e414f965e9"
+    }
+   ]
+  },
+  {
+   "id": "sova200",
+   "name": "Sova200",
+   "model": "ru_RU-sova200-medium.onnx",
+   "espeak": "ru-mitrokun",
+   "source": "https://huggingface.co/rraaww/ru_piper/blob/ba4a8c784ff536f71e4dd48bd6815092fb02cd65/ru_RU-sova200-medium.onnx",
+   "files": [
+    {
+     "path": "sova200/ru_RU-sova200-medium.decoder.onnx",
+     "size": 6670869,
+     "sha256": "cce9860d8ad5a1c3b7ebfd058e7c18b366f664edbe55578423d68541387fa345"
+    },
+    {
+     "path": "sova200/ru_RU-sova200-medium.encoder.onnx",
+     "size": 15745413,
+     "sha256": "dfaa85d11916f40fe58947f56cd4113d7af0670bd7b168ee4bb3f63121b9a61d"
+    },
+    {
+     "path": "sova200/ru_RU-sova200-medium.onnx.json",
+     "size": 5074,
+     "sha256": "dd8369fc866268211807d119215033a4189113bc7384df34075e03c8bed1bb01"
+    }
+   ]
+  },
+  {
+   "id": "sushkov_v4",
+   "name": "Sushkov V4",
+   "model": "ru_RU-sushkov_v4-medium.onnx",
+   "espeak": "ru-mitrokun",
+   "source": "https://huggingface.co/rraaww/ru_piper/blob/ba4a8c784ff536f71e4dd48bd6815092fb02cd65/ru_RU-sushkov_v4-medium.onnx",
+   "files": [
+    {
+     "path": "sushkov_v4/ru_RU-sushkov_v4-medium.decoder.onnx",
+     "size": 6670623,
+     "sha256": "b00c593cc384178afe9f179165c8c31745358bd672473a44175f3e2b8bde2685"
+    },
+    {
+     "path": "sushkov_v4/ru_RU-sushkov_v4-medium.encoder.onnx",
+     "size": 15745411,
+     "sha256": "6cd93b885ab5570b7c111080ab27d71610b32033c935be9af82842653ebb98cc"
+    },
+    {
+     "path": "sushkov_v4/ru_RU-sushkov_v4-medium.onnx.json",
+     "size": 4897,
+     "sha256": "51233e4c28e81a105070c1282e1b65e1753193881aebf7cfddfa35696b31769b"
+    }
+   ]
+  },
+  {
+   "id": "luka",
+   "name": "Luka",
+   "model": "ru_RU-luka-medium.onnx",
+   "espeak": "ru",
+   "source": "https://huggingface.co/superkeka/piper-tts-luka/blob/a1a78dd5e1f32fb859e338509cc76012ff42c624/ru/ru_RU/luka/medium/ru_RU-luka-medium.onnx",
+   "files": [
+    {
+     "path": "luka/ru_RU-luka-medium.decoder.onnx",
+     "size": 6670623,
+     "sha256": "c1df82842436323da4dcdb20710c7b73a94c83daafdb18e78a780867631fd776"
+    },
+    {
+     "path": "luka/ru_RU-luka-medium.encoder.onnx",
+     "size": 15745410,
+     "sha256": "91cd0d1d8e35b939f8b8191b4e5c64c5b0ff084a664cb33aa83c8d7051d8ac2d"
+    },
+    {
+     "path": "luka/ru_RU-luka-medium.onnx.json",
+     "size": 4855,
+     "sha256": "595d8181574bf4ec7a84e69f52253ee606a589c705b38b238b3f7708b63986fd"
+    }
+   ]
+  }
+ ]
+}
